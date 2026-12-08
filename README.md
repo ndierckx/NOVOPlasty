@@ -2,6 +2,8 @@
 
 NOVOPlasty is a de novo assembler and heteroplasmy/variance caller for short circular genomes.  
 
+**If you look for an organelle assembler for long reads: https://github.com/ndierckx/NANOPlasty**
+
 **Last updates: 20/07/23 version 4.3.3**  
 - UPDATED CONFIG FILE!
 - Included a new feature "Reduce ambigious N's", which will avoid ambigious nucleotides by always choosing the majority during consensus calling.
